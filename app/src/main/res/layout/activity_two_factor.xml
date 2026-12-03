@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp" android:gravity="center_vertical">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Confirme seu acesso" android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall" />
+
+    <TextView android:id="@+id/tvDestino" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Digite o código de 6 dígitos enviado ao e-mail do seu cadastro."
+        android:textSize="16sp" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etCodigo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="@string/codigo" android:inputType="number" android:maxLength="6"
+            android:imeOptions="actionDone" android:saveEnabled="false" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView android:id="@+id/tvErro" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:textColor="?attr/colorError" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+    <TextView android:id="@+id/tvReenvio" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite" android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnValidar" android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginTop="20dp" android:text="@string/validar" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnReenviar" style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Reenviar código por e-mail" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVoltar" style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Voltar ao login" />
+
+    <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:visibility="gone" />
+</LinearLayout>
