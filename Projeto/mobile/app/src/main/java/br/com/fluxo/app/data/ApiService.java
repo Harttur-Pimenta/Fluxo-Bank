@@ -21,6 +21,15 @@ public interface ApiService {
     @POST("login")
     Call<LoginResponse> login(@Body LoginRequest body);
 
+    @POST("senha/recuperacao/solicitar")
+    Call<JsonObject> solicitarRecuperacao(@Body Map<String, String> body);
+
+    @POST("senha/recuperacao/validar")
+    Call<JsonObject> validarCodigoRecuperacao(@Body Map<String, String> body);
+
+    @POST("senha/recuperacao/redefinir")
+    Call<JsonObject> redefinirSenha(@Body Map<String, String> body);
+
     @POST("2fa/validar")
     Call<LoginResponse> validar2fa(@Header("Authorization") String bearerTemporario,
                                    @Body Map<String, String> body);

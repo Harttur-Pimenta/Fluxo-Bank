@@ -5,7 +5,7 @@ App nativo Android (Java, Android Studio) que consome a API do Fluxo Bank
 
 ## Como abrir
 1. Android Studio (Koala ou mais novo) → **Open** → selecione esta pasta.
-2. Aguarde o **Gradle Sync** (precisa de internet).
+2. Use o JDK 17 ou superior para o Gradle, instale o Android SDK 34 e aguarde o **Gradle Sync** (precisa de internet).
 3. Rode em emulador ou celular (Android 7.0+).
 
 ## Etapa 1 (esta)
@@ -24,6 +24,7 @@ e Perfil e segurança (dados do usuário, bloquear/desbloquear a própria conta)
 (`docs/ROTEIRO_APRESENTACAO.md`). O manual do usuário está em documento separado.
 
 ## Observações
+- Na tela de login, **Esqueci minha senha** permite solicitar uma recuperação ou informar o código de seis dígitos fornecido pelo suporte. Após validar o código, informe e confirme a nova senha.
 - Em **Perfil → Segurança e limites**, confirme a senha e o código recebido por e-mail para ativar o 2FA. O login tem uma opção para reenviar o código.
 - **Solicitações e suporte** exibe a situação de abertura da conta PF ou PJ e os protocolos de alterações, limites, desbloqueio, encerramento e contestação. Acompanhe ali a resposta do atendimento.
 - Em **Meus cartões**, toque em um cartão para ver os dados mascarados e acessar o virtual vinculado ao físico ou o histórico de compras de débito. A contestação abre um chamado referente à compra selecionada.
